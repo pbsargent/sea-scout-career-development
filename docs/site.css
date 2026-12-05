@@ -54,6 +54,12 @@ h1 span { display: block; color: var(--gold); }
 .primary:hover { background: #ffd67d; }
 .text-link { text-underline-offset: .25em; }
 .play::before { content: ""; display: block; width: .65rem; height: .8rem; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.handbook { border-bottom: 1px solid var(--line); }
+.handbook-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-block: 1.5rem; }
+.handbook h2 { margin-bottom: .4rem; font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -.03em; }
+.handbook p { max-width: 44rem; margin: 0; color: var(--muted); line-height: 1.55; }
+.handbook-download { display: inline-flex; padding: .72rem 1rem; border: 1px solid var(--blue); border-radius: 4px; color: var(--blue); font-weight: 800; text-decoration: none; }
+.handbook-download:hover { color: white; background: var(--blue); }
 .series { background: var(--paper); padding-block: clamp(2.8rem, 6vw, 5rem); }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 1.2rem; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 1.25rem; }
 .section-heading h2 { font-size: clamp(2.05rem, 4.8vw, 3.55rem); margin-bottom: .45rem; line-height: 1; letter-spacing: -.042em; }
