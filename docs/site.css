@@ -70,8 +70,11 @@ h1 span { display: block; color: var(--gold); }
 .topic { margin-top: 2.4rem; scroll-margin-top: 1rem; }
 .topic h3 { margin-bottom: .85rem; padding-left: .72rem; border-left: 4px solid var(--red); font-size: 1.5rem; line-height: 1.15; letter-spacing: -.025em; }
 .episodes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .95rem; padding: 0; list-style: none; margin-block: 0; }
-.episode { display: grid; grid-template-rows: auto auto 1fr; gap: .45rem; height: 100%; min-height: 150px; padding: 1.05rem; border: 1px solid var(--line); border-radius: 6px; background: white; text-decoration: none; box-shadow: 0 2px 3px #0b213d08; }
-.episode:hover { border-color: var(--blue); box-shadow: 0 4px 12px #0b213d14; }
+.episodes > li { display: grid; grid-template-rows: 1fr auto; min-width: 0; border: 1px solid var(--line); border-radius: 6px; background: white; box-shadow: 0 2px 3px #0b213d08; }
+.episodes > li:hover, .episodes > li:focus-within { border-color: var(--blue); box-shadow: 0 4px 12px #0b213d14; }
+.episode { display: grid; grid-template-rows: auto auto 1fr; gap: .45rem; min-height: 150px; padding: 1.05rem; border-radius: 6px 6px 0 0; text-decoration: none; }
+.episode-chapter { display: block; padding: .7rem 1.05rem; border-top: 1px solid var(--line); border-radius: 0 0 6px 6px; color: var(--blue); font-size: .9rem; font-weight: 750; text-underline-offset: .22em; }
+.episode-chapter:hover { background: #e7eff6; }
 .episode-meta { display: flex; align-items: center; gap: .4rem; font-size: .875rem; font-weight: 750; color: var(--blue); }
 .episode-meta .play { margin-left: auto; display: grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: 50%; background: #e7eff6; color: var(--blue); }
 .episode-meta .play::before { width: .52rem; height: .62rem; margin-left: 2px; }
