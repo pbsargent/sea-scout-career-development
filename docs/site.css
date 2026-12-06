@@ -27,12 +27,11 @@ button { font: inherit; }
 .header-inner, .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
 .header-inner { min-height: 82px; }
 .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; flex-shrink: 0; }
-.brand img { width: 50px; height: 50px; }
-/* Offset the transparent padding so the two wordmarks align. */
-.brand .scouting-america-logo { width: 144px; height: auto; margin-top: .25rem; margin-inline-start: -7px; }
-.brand strong, .brand small { display: block; }
-.brand strong { font-size: 1.36rem; line-height: 1; font-weight: 900; letter-spacing: -.045em; }
-.brand small { font-size: .72rem; line-height: 1.3; margin-top: .3rem; letter-spacing: .115em; text-transform: uppercase; font-weight: 750; }
+.brand > img { width: 50px; height: 50px; }
+.brand .scouting-america-logo { height: auto; margin-top: .25rem; }
+/* The header asset has transparent padding around the logotype. */
+.masthead .scouting-america-logo { width: 144px; margin-inline-start: -7px; }
+.brand strong { display: block; font-size: 1.36rem; line-height: 1; font-weight: 900; letter-spacing: -.045em; }
 .site-nav { display: flex; align-items: center; flex-wrap: wrap; gap: clamp(.75rem, 3vw, 2rem); font-size: .93rem; font-weight: 750; }
 .site-nav a { text-decoration: none; text-underline-offset: .24em; }
 .site-nav a:hover { text-decoration: underline; }
@@ -87,7 +86,8 @@ h1 span { display: block; color: var(--gold); }
 .author-bio { max-width: 44rem; }
 .author p { margin: .75rem 0 0; color: var(--muted); line-height: 1.6; }
 .site-footer { background: var(--deep); color: white; border-top: 4px solid var(--gold); padding-block: 1.45rem; }
-.site-footer .brand img { border-radius: 5px; background: white; padding: 3px; }
+.site-footer .brand > img { border-radius: 5px; background: white; padding: 3px; }
+.site-footer .scouting-america-logo { width: 130px; }
 .player { color: var(--ink); width: min(880px, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: 0; border: 0; border-radius: 10px; box-shadow: 0 12px 60px #0008; }
 .player::backdrop { background: #071321d9; }
 .player-top, .player-bottom { display: flex; align-items: center; gap: .8rem; justify-content: space-between; padding: .85rem 1rem; }
