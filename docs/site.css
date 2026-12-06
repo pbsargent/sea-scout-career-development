@@ -28,9 +28,9 @@ button { font: inherit; }
 .header-inner { min-height: 82px; }
 .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; flex-shrink: 0; }
 .brand > img { width: 50px; height: 50px; }
-.brand .scouting-america-logo { height: auto; margin-top: .25rem; }
-/* The header asset has transparent padding around the logotype. */
-.masthead .scouting-america-logo { width: 144px; margin-inline-start: -7px; }
+.brand .scouting-america-logo { height: auto; margin-block-start: 1px; }
+/* Offset the header asset's transparent padding to match the footer's visible gap and alignment. */
+.masthead .scouting-america-logo { width: 144px; margin-block-start: -3px; margin-inline-start: -7px; }
 .brand strong { display: block; font-size: 1.36rem; line-height: 1; font-weight: 900; letter-spacing: -.045em; }
 .site-nav { display: flex; align-items: center; flex-wrap: wrap; gap: clamp(.75rem, 3vw, 2rem); font-size: .93rem; font-weight: 750; }
 .site-nav a { text-decoration: none; text-underline-offset: .24em; }
